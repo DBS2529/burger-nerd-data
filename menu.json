@@ -1,76 +1,186 @@
 {
-  "restaurantName": "برغر نيرد",
-  "currency": "ل.س",
-  "whatsappNumber": "963984533759",
-  "deliveryFee": 0,
-  "updatedAt": "2026-12-13T16:33:36.888Z",
   "categories": [
     {
-      "id": "cat-beef",
-      "name": "برغر اللحم",
+      "id": "cat-smash-specialty-burgers",
+      "name": "برغر سماش ومأكولات مميزة",
       "items": [
         {
-          "id": "double-cheese-smash",
-          "name": "دبل تشيز سماش برغر",
-          "description": "شريحتا لحم أنغوس مشوية مع طبقتي شيدر ذائب، بصل مكرمل، مخلل خيار، وصوص نيرد الخاص داخل خبز البريوش.",
-          "basePrice": 48000,
-          "price": 38000,
+          "id": "truffle-mushroom-smash",
+          "name": "ترافل ماشروم سماش برغر",
+          "description": "شريحتا لحم سماش مشويتان مع فطر طازج، جبنة سويسرية ذائبة، ومايونيز الكمأة داخل خبز بريوش محمص.",
+          "basePrice": 460,
+          "price": 460,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "supreme-double-melt-burger",
+          "name": "سوبريم دبل ميلت برغر",
+          "description": "برغر لحم مزدوج بطبقة شيدر غنية، صوص سوبريم المدخن، بصل مكرمل، ومخلل خيار مقرمش.",
+          "basePrice": 440,
+          "price": 396,
           "offerActive": true,
-          "discountPercent": 20,
-          "image": "https://i.postimg.cc/6Qczqf7S/1797157795591.jpg",
-          "available": true
-        },
-        {
-          "id": "classic-beef-burger",
-          "name": "كلاسيك بيف برغر",
-          "description": "شريحة لحم بقري طازج مشوي على اللهب مع جبنة شيدر، خس مقرمش، طماطم، مخلل، وصوص كلاسيك.",
-          "basePrice": 36000,
-          "price": 36000,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
-          "available": true
-        }
-      ]
-    },
-    {
-      "id": "cat-chicken",
-      "name": "برغر الدجاج",
-      "items": [
-        {
-          "id": "crispy-chicken-burger",
-          "name": "كريسبي تشيكن برغر",
-          "description": "صدر دجاج مقرمش ذهبي متبّل مع سلطة كول سلو طازجة، مخلل خيار، ومايونيز حار داخل خبز البريوش.",
-          "basePrice": 34000,
-          "price": 34000,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
-          "available": true
-        }
-      ]
-    },
-    {
-      "id": "cat-sides",
-      "name": "المقبلات",
-      "items": [
-        {
-          "id": "cheesy-fries",
-          "name": "بطاطا مقلية بالجبن",
-          "description": "بطاطا ذهبية مقرمشة مغطاة بصلصة الشيدر الساخنة وشرائح الهالبينو.",
-          "basePrice": 28000,
-          "price": 28000,
-          "offerActive": false,
-          "discountPercent": 20,
+          "discountPercent": 10,
           "image": "",
           "available": true
         },
         {
-          "id": "crispy-onion-rings",
-          "name": "حلقات بصل مقرمشة",
-          "description": "حلقات بصل ذهبية مقرمشة تُقدّم ساخنة مع صوص التغميس الخاص.",
-          "basePrice": 22000,
-          "price": 22000,
+          "id": "jalapeno-crunch-burger",
+          "name": "هالبينو كرانش برغر",
+          "description": "شريحة لحم متبّلة مع شرائح هالبينو حارة، رقائق تورتيلا مقرمشة، جبنة شيدر، وصوص سبايسي.",
+          "basePrice": 410,
+          "price": 410,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "bbq-bacon-style-burger",
+          "name": "سموكي باربكيو برغر",
+          "description": "لحم مشوي على الصاج مع صوص باربكيو مدخن، حلقات بصل مقرمشة، وجبنة شيدر ذائبة.",
+          "basePrice": 430,
+          "price": 430,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "blue-cheese-crisp-burger",
+          "name": "بلو تشيز كرانش برغر",
+          "description": "برغر لحم فاخر مع لمسة جبنة زرقاء كريمية، بصل مشوي، وجرجير طازج داخل خبز بريوش.",
+          "basePrice": 470,
+          "price": 470,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cheddar-bomb-smash",
+          "name": "تشيدر بومب سماش",
+          "description": "شريحتا لحم مع شلال صلصة شيدر ساخنة، صوص ثوم مدخن، ومخلل داخل خبز طري.",
+          "basePrice": 420,
+          "price": 420,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "honey-mustard-beef-burger",
+          "name": "هاني ماسترد بيف برغر",
+          "description": "شريحة لحم مشوية مع صوص العسل والخردل، جبنة شيدر، خس، وطماطم.",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "mexican-guacamole-burger",
+          "name": "مكسيكان غواكامولي برغر",
+          "description": "برغر لحم متبّل مع طبقة أفوكادو وغواكامولي، سالسا خفيفة، وجبنة ذائبة.",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": false
+        }
+      ]
+    },
+    {
+      "id": "cat-crispy-supreme-chicken",
+      "name": "كريسبي وسوبريم الدجاج",
+      "items": [
+        {
+          "id": "supreme-crispy-chicken-burger",
+          "name": "سوبريم كريسبي برغر",
+          "description": "صدر دجاج مقرمش ذهبي مع طبقة جبنة ذائبة، صوص سوبريم الخاص، وكول سلو مقرمش.",
+          "basePrice": 370,
+          "price": 333,
+          "offerActive": true,
+          "discountPercent": 10,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "nashville-hot-crispy",
+          "name": "ناشفيل هوت كريسبي برغر",
+          "description": "دجاج كريسبي مدهون بزيت الفلفل الحار على طريقة ناشفيل مع مخلل شبت وصوص بارد يوازن الحرارة.",
+          "basePrice": 380,
+          "price": 380,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "korean-sweet-spicy-crispy",
+          "name": "كوريان سويت آند سبايسي كريسبي",
+          "description": "قطع دجاج كريسبي مغطاة بصوص كوري حلو وحار مع رشة سمسم وبصل أخضر.",
+          "basePrice": 360,
+          "price": 360,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cheesy-supreme-chicken-roll",
+          "name": "سوبريم تشيزي رول",
+          "description": "لفافة كريسبي دجاج محشوة بجبنة موزاريلا وشيدر ساخنة مع صوص رانش وأعشاب.",
+          "basePrice": 320,
+          "price": 320,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "maple-garlic-crispy-burger",
+          "name": "ميبل غارليك كريسبي برغر",
+          "description": "دجاج مقرمش مع صوص الثوم والميبل الحلو، جبنة ذائبة، وخبز بريوش.",
+          "basePrice": 375,
+          "price": 375,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cordon-bleu-crispy-box",
+          "name": "كوردون بلو كريسبي بوكس",
+          "description": "قطعة كوردون بلو مقرمشة محشوة بالجبنة مع بطاطا وصوص كريمي خاص.",
+          "basePrice": 390,
+          "price": 390,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "crispy-strips-5pcs-plate",
+          "name": "كريسبي ستريبس (5 قطع)",
+          "description": "خمس أصابع دجاج مقرمشة متبّلة بتوابل خاصة تُقدّم مع بطاطا وصوصين للتغميس.",
+          "basePrice": 340,
+          "price": 340,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "cheddar-jalapeno-crispy",
+          "name": "تشيدر هالبينو كريسبي برغر",
+          "description": "دجاج كريسبي مقرمش مع جبنة شيدر سائلة وهالبينو وصوص رانش حار.",
+          "basePrice": 365,
+          "price": 365,
           "offerActive": false,
           "discountPercent": 0,
           "image": "",
@@ -79,15 +189,402 @@
       ]
     },
     {
-      "id": "cat-drinks",
-      "name": "المشروبات",
+      "id": "cat-loaded-fries-starters",
+      "name": "لودد فرايز ومقبلات عصرية",
       "items": [
         {
-          "id": "iced-cola-lemon",
-          "name": "كولا مثلجة بالليمون",
-          "description": "مشروب غازي بارد يُقدّم مع مكعبات الثلج وشريحة ليمون طازجة.",
-          "basePrice": 12000,
-          "price": 12000,
+          "id": "supreme-loaded-fries",
+          "name": "سوبريم لودد فرايز",
+          "description": "بطاطا مقلية غارقة بصوص الجبن، قطع دجاج كريسبي، هالبينو، بصل مقرمش، وصوص سوبريم.",
+          "basePrice": 290,
+          "price": 290,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "beef-chili-cheddar-fries",
+          "name": "بيف تشيلي تشيدر فرايز",
+          "description": "بطاطا مقلية مغطاة بلحم مفروم متبّل بصوص التشيلي، جبنة شيدر ذائبة، وكريمة حامضة.",
+          "basePrice": 310,
+          "price": 310,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "truffle-parmesan-fries",
+          "name": "ترافل بارميزان فرايز",
+          "description": "بطاطا مقلية مقرمشة مع زيت الكمأة، جبنة بارميزان مبشورة، وبقدونس طازج.",
+          "basePrice": 250,
+          "price": 250,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "mozzarella-sticks-5pcs",
+          "name": "أصابع موزاريلا مقرمشة (5 قطع)",
+          "description": "أصابع جبنة موزاريلا مطاطية بغلاف مقرمش تُقدّم مع صوص مارينارا أو رانش.",
+          "basePrice": 210,
+          "price": 210,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "buffalo-wings-6pcs",
+          "name": "بافلو وينغز (6 قطع)",
+          "description": "أجنحة دجاج مقرمشة مقلّبة بصوص البافلو الحار مع صوص بلو تشيز أو رانش.",
+          "basePrice": 270,
+          "price": 270,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "dynamite-crispy-bites",
+          "name": "داينمايت كريسبي بايتس",
+          "description": "قطع دجاج مقرمشة مغطاة بصوص الداينمايت الكريمي الحار مع سمسم وبصل أخضر.",
+          "basePrice": 260,
+          "price": 260,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "mac-and-cheese-balls-4pcs",
+          "name": "كرات ماك آند تشيز مقرمشة (4 قطع)",
+          "description": "معكرونة بالجبنة الذائبة مشكّلة ومقلية بقرمشة ذهبية مع صوص شيدر.",
+          "basePrice": 220,
+          "price": 220,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "crispy-onion-rings-basket",
+          "name": "سلة حلقات بصل كريسبي",
+          "description": "حلقات بصل مقرمشة ذهبية تُقدّم ساخنة مع صوص باربكيو أو ثوم مدخن.",
+          "basePrice": 170,
+          "price": 170,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-quesadillas-wraps-bowls",
+      "name": "كاساديا، رابس وباولز",
+      "items": [
+        {
+          "id": "chicken-quesadilla-melt",
+          "name": "تشيكن كاساديا بالجبنة",
+          "description": "خبز تورتيلا محمص محشو بدجاج متبّل، مزيج أجبان ذائبة، فليفلة، وذرة مع صوص سالسا.",
+          "basePrice": 330,
+          "price": 330,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "beef-steak-quesadilla",
+          "name": "بيف ستيك كاساديا",
+          "description": "شرائح لحم متبّلة على الصاج مع جبنة ذائبة وبصل مشوي وفطر داخل خبز تورتيلا.",
+          "basePrice": 380,
+          "price": 380,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "supreme-crispy-wrap",
+          "name": "سوبريم كريسبي راب",
+          "description": "قطع دجاج كريسبي، خس، جبنة شيدر، بطاطا، وصوص سوبريم ملفوفة ومحمصة على الصاج.",
+          "basePrice": 280,
+          "price": 280,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "spicy-peri-peri-wrap",
+          "name": "بيري بيري سبايسي راب",
+          "description": "دجاج متبّل بصوص بيري بيري الحار مع فليفلة، جبنة، وصوص كريمي داخل خبز تورتيلا.",
+          "basePrice": 275,
+          "price": 275,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "crispy-rice-bowl",
+          "name": "كريسبي تشيكن رايس باول",
+          "description": "أرز متبّل مغطى بقطع دجاج كريسبي، ذرة، صوص شيدر، وصوص سبايسي مايونيز.",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "bbq-pulled-beef-bowl",
+          "name": "سموكي بيف رايس باول",
+          "description": "لحم متبّل بصوص الباربكيو فوق أرز مفلفل مع بصل مقرمش، أفوكادو، وصوص رانش.",
+          "basePrice": 395,
+          "price": 395,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "nachos-supreme-platter",
+          "name": "ناتشوز سوبريم بلاتر",
+          "description": "رقائق ذرة مقرمشة مغطاة بصلصة جبنة، لحم أو دجاج متبّل، هالبينو، وسالسا طازجة.",
+          "basePrice": 285,
+          "price": 285,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "philly-cheese-steak-sub",
+          "name": "فيلي تشيز ستيك صب",
+          "description": "شرائح لحم مشوية مع بصل وفليفلة وجبنة ذائبة داخل خبز صب طري محمص.",
+          "basePrice": 370,
+          "price": 370,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-pasta-gourmet",
+      "name": "باستا وأطباق غربية خاصة",
+      "items": [
+        {
+          "id": "pink-sauce-crispy-pasta",
+          "name": "بينك صوص كريسبي باستا",
+          "description": "باستا بيني بصوص الكريمة والطماطم الوردي مع قطع دجاج كريسبي وجبنة بارميزان.",
+          "basePrice": 360,
+          "price": 360,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "alfredo-mushroom-pasta",
+          "name": "ألفريدو ماشروم باستا",
+          "description": "باستا غنية بصوص الكريمة والألفريدو مع فطر طازج، دجاج مشوي، ورشة فلفل أسود.",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "spicy-arrabbiata-penne",
+          "name": "سبايسي أرابياتا باستا",
+          "description": "باستا بصوص الطماطم والفلفل الحار مع زيتون، ريحان، وجبنة مبشورة.",
+          "basePrice": 310,
+          "price": 310,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "creamy-mac-and-cheese-pot",
+          "name": "كريمي ماك آند تشيز بوت",
+          "description": "باستا مخبوزة بصوص أجبان غني ومقرمشة من الوجه مع طبقة جبنة إضافية.",
+          "basePrice": 325,
+          "price": 325,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "garlic-herb-bread-basket",
+          "name": "خبز بالثوم والأعشاب والجبنة",
+          "description": "شرائح خبز محمصة بزبدة الثوم والأعشاب ومغطاة بجبنة ذائبة.",
+          "basePrice": 150,
+          "price": 150,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "caesar-crispy-chicken-salad",
+          "name": "سيزر سلطة مع كريسبي دجاج",
+          "description": "خس روماني طازج، قطع خبز محمصة، جبنة بارميزان، ودجاج كريسبي مع صوص السيزر.",
+          "basePrice": 240,
+          "price": 240,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-dips-sides-extras",
+      "name": "صوصات غريبة وإضافات",
+      "items": [
+        {
+          "id": "supreme-house-dip",
+          "name": "صوص سوبريم الخاص",
+          "description": "صوص غني بلمسة مدخنة وأعشاب وتوابل خفيفة مناسب للبرغر والبطاطا.",
+          "basePrice": 40,
+          "price": 40,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "truffle-mayo-dip",
+          "name": "صوص ترافل مايونيز",
+          "description": "مايونيز كريمي بنكهة الكمأة الفاخرة.",
+          "basePrice": 50,
+          "price": 50,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "hot-honey-sriracha-dip",
+          "name": "هوت هاني سريراتشا صوص",
+          "description": "مزيج مميز يجمع بين حلاوة العسل وحرارة الفلفل.",
+          "basePrice": 45,
+          "price": 45,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "warm-cheddar-cheese-cup",
+          "name": "كوب صلصة شيدر دافئة",
+          "description": "صلصة جبنة شيدر ناعمة للتغميس أو الإضافة.",
+          "basePrice": 45,
+          "price": 45,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "smoked-garlic-ranch-dip",
+          "name": "سموكي غارليك رانش",
+          "description": "صوص رانش بالثوم المدخن والأعشاب الطازجة.",
+          "basePrice": 40,
+          "price": 40,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "extra-smash-patty-cheese",
+          "name": "إضافة شريحة لحم سماش مع جبنة",
+          "description": "شريحة لحم سماش إضافية مع شريحة جبنة ذائبة.",
+          "basePrice": 150,
+          "price": 150,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-desserts-shakes-drinks",
+      "name": "حلويات وميلك شيك ومشروبات",
+      "items": [
+        {
+          "id": "lotus-biscoff-milkshake",
+          "name": "لوتس بيسكوف ميلك شيك",
+          "description": "ميلك شيك كريمي بكريمة اللوتس وبسكويت مطحون ومزين بصوص الكراميل.",
+          "basePrice": 180,
+          "price": 180,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "pistachio-kunafa-milkshake",
+          "name": "فستق وكنافة ميلك شيك",
+          "description": "ميلك شيك مميز بنكهة الفستق الحلبي مع لمسة كنافة مقرمشة.",
+          "basePrice": 195,
+          "price": 195,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "salted-caramel-brownie",
+          "name": "سولتد كراميل براوني دافئ",
+          "description": "قطعة براوني شوكولا غنية مع صوص الكراميل المملح وتُقدّم دافئة.",
+          "basePrice": 160,
+          "price": 160,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "churro-bites-chocolate-dip",
+          "name": "تشورو بايتس مع صوص شوكولا",
+          "description": "قطع تشورو مقرمشة بالقرفة والسكر تُقدّم مع صوص شوكولا دافئ.",
+          "basePrice": 145,
+          "price": 145,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "blue-lagoon-mojito",
+          "name": "بلو لاغون موهيتو",
+          "description": "مشروب منعش بالليمون والنعنع ونكهة البلو لاغون مع ثلج مجروش.",
+          "basePrice": 110,
+          "price": 110,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "iced-hibiscus-berry-cooler",
+          "name": "آيسد كركديه وتوت كولر",
+          "description": "مشروب بارد منعش يجمع بين الكركديه ونكهة التوت والليمون.",
+          "basePrice": 105,
+          "price": 105,
           "offerActive": false,
           "discountPercent": 0,
           "image": "",
