@@ -17,7 +17,7 @@
           "price": 330,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/VLxw1ThJ/classic-beef-burger-meal.webp",
           "available": true
         },
         {
@@ -28,7 +28,7 @@
           "price": 360,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/XND31XcX/bbq-beef-burger-meal.webp",
           "available": true
         },
         {
@@ -39,7 +39,7 @@
           "price": 396,
           "offerActive": true,
           "discountPercent": 10,
-          "image": "",
+          "image": "https://i.postimg.cc/fRYNbC45/home-beef-burger-meal.webp",
           "available": true
         },
         {
@@ -50,7 +50,7 @@
           "price": 420,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/2ygskb2t/smash-burger-200g-meal.webp",
           "available": true
         },
         {
@@ -61,7 +61,7 @@
           "price": 350,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/vmMdxnMn/meat-burger-120g-meal.webp",
           "available": true
         },
         {
@@ -72,7 +72,7 @@
           "price": 390,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/8k3QB9Nz/steak-charcoal-burger-150g-meal.webp",
           "available": true
         }
       ]
@@ -89,7 +89,7 @@
           "price": 310,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/6pCXQcsQ/classic-chicken-burger-meal.webp",
           "available": true
         },
         {
@@ -100,7 +100,7 @@
           "price": 340,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/kMZ3Fzq4/steak-charcoal-chicken-burger-meal.webp",
           "available": true
         },
         {
@@ -111,7 +111,7 @@
           "price": 350,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/xTJQwYtZ/chicken-home-burger-meal.webp",
           "available": true
         },
         {
@@ -122,7 +122,7 @@
           "price": 324,
           "offerActive": true,
           "discountPercent": 10,
-          "image": "",
+          "image": "https://i.postimg.cc/rF0TBcQh/buffalo-zinger-burger-meal.webp",
           "available": true
         },
         {
@@ -133,7 +133,7 @@
           "price": 385,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/bw1hvgXw/dynamite-zinger-burger-meal.webp",
           "available": true
         },
         {
@@ -144,7 +144,7 @@
           "price": 330,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/G3NwJVdT/zinger-burger-meal.webp",
           "available": true
         },
         {
@@ -155,7 +155,7 @@
           "price": 345,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/wTyzCH0b/chicken-doritos-meal.webp",
           "available": true
         }
       ]
@@ -172,7 +172,7 @@
           "price": 780,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/Gh8RWrqK/beef-steak-meal-400g.webp",
           "available": true
         },
         {
@@ -183,7 +183,7 @@
           "price": 460,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/GhWRrNfH/chicken-steak-meal.webp",
           "available": true
         }
       ]
@@ -200,7 +200,7 @@
           "price": 180,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/1zPZVFP7/sandwich-chicken-shawarma.webp",
           "available": true
         },
         {
@@ -211,7 +211,7 @@
           "price": 230,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/k4YrHhSj/sandwich-meat-shawarma.webp",
           "available": true
         },
         {
@@ -222,7 +222,7 @@
           "price": 110,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/gJ2FNPxg/sandwich-fries.webp",
           "available": true
         },
         {
@@ -233,7 +233,7 @@
           "price": 215,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/TwN8sHbH/sandwich-mexicano.webp",
           "available": true
         },
         {
@@ -244,7 +244,7 @@
           "price": 210,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/sxbkjQw4/sandwich-zinger.webp",
           "available": true
         },
         {
@@ -255,7 +255,7 @@
           "price": 175,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/hvJFRb8k/sandwich-nuggets.webp",
           "available": true
         },
         {
@@ -266,7 +266,7 @@
           "price": 205,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/j2WVYQQW/sandwich-shish.webp",
           "available": true
         },
         {
@@ -277,7 +277,7 @@
           "price": 225,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/MT3kLrBb/sandwich-ghawasa.webp",
           "available": true
         },
         {
@@ -288,7 +288,7 @@
           "price": 220,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/cJZNt3Z9/sandwich-chicken-fajita.webp",
           "available": true
         },
         {
@@ -299,7 +299,7 @@
           "price": 250,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/vT1RwLLZ/sandwich-piccata-steak.webp",
           "available": true
         },
         {
@@ -310,7 +310,7 @@
           "price": 240,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/5t3WBt2X/sandwich-chick-shack-steak.webp",
           "available": true
         },
         {
@@ -321,7 +321,7 @@
           "price": 200,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/s2cCY2gD/sandwich-crispy.webp",
           "available": true
         },
         {
@@ -332,7 +332,7 @@
           "price": 205,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/6q7sxLL4/sandwich-spicy.webp",
           "available": true
         },
         {
@@ -343,7 +343,7 @@
           "price": 215,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/wvj80d1B/sandwich-escalope.webp",
           "available": true
         },
         {
@@ -354,7 +354,7 @@
           "price": 220,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/d1VP4Kh1/sandwich-francisco.webp",
           "available": true
         }
       ]
