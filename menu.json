@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T22:35:15.597Z",
+  "updatedAt": "2026-12-13T22:36:12.638Z",
   "categories": [
     {
       "id": "cat-beef-burgers",
@@ -371,6 +371,17 @@
           "price": 50,
           "offerActive": false,
           "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1797201370933-xe8",
+          "name": "سفن اب",
+          "description": "",
+          "basePrice": 70,
+          "price": 50,
+          "offerActive": true,
+          "discountPercent": 28,
           "image": "",
           "available": true
         }
