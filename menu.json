@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T22:56:23.731Z",
+  "updatedAt": "2026-12-13T22:57:33.039Z",
   "categories": [
     {
       "id": "cat-beef-burgers",
@@ -13,8 +13,8 @@
           "id": "classic-beef-burger-meal",
           "name": "كلاسيك برغر",
           "description": "شريحة لحم عجل 100 غ مشوية مع صوص خاص، خس طازج، ومخلل، تُقدّم كوجبة متكاملة.",
-          "basePrice": 330,
-          "price": 330,
+          "basePrice": 500,
+          "price": 500,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/qvD54Cqg/classic-beef-burger-meal.webp",
@@ -24,8 +24,8 @@
           "id": "bbq-beef-burger-meal",
           "name": "باربكيو برغر",
           "description": "شريحة لحم عجل 120 غ مع صوص باربكيو مدخن، خس، ومخلل باربكيو ضمن وجبة شهية.",
-          "basePrice": 360,
-          "price": 360,
+          "basePrice": 528,
+          "price": 528,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/0yyBTC83/bbq-beef-burger-meal.webp",
@@ -372,7 +372,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "",
-          "available": false
+          "available": true
         },
         {
           "id": "item-1797201370933-xe8",
@@ -394,7 +394,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/qvD54Cqg/classic-beef-burger-meal.webp",
-          "available": false
+          "available": true
         }
       ]
     }
