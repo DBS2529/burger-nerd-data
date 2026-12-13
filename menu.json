@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T21:06:15.123Z",
+  "updatedAt": "2026-12-13T22:31:23.737Z",
   "categories": [
     {
       "id": "cat-beef-burgers",
@@ -355,6 +355,23 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/FKfnRskx/sandwich-francisco.webp",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-1797201051915",
+      "name": "المشروبات",
+      "items": [
+        {
+          "id": "item-1797201081679-s67",
+          "name": "ببسي",
+          "description": "",
+          "basePrice": 50,
+          "price": 50,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
