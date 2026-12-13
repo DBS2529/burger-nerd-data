@@ -1,0 +1,99 @@
+{
+  "restaurantName": "برغر نيرد",
+  "currency": "ل.س",
+  "whatsappNumber": "963984533759",
+  "deliveryFee": 0,
+  "updatedAt": "2026-12-13T12:00:00Z",
+  "categories": [
+    {
+      "id": "cat-beef",
+      "name": "برغر اللحم",
+      "items": [
+        {
+          "id": "double-cheese-smash",
+          "name": "دبل تشيز سماش برغر",
+          "description": "شريحتا لحم أنغوس مشوية مع طبقتي شيدر ذائب، بصل مكرمل، مخلل خيار، وصوص نيرد الخاص داخل خبز البريوش.",
+          "basePrice": 48000,
+          "price": 38000,
+          "offerActive": true,
+          "discountPercent": 20,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "classic-beef-burger",
+          "name": "كلاسيك بيف برغر",
+          "description": "شريحة لحم بقري طازج مشوي على اللهب مع جبنة شيدر، خس مقرمش، طماطم، مخلل، وصوص كلاسيك.",
+          "basePrice": 36000,
+          "price": 36000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-chicken",
+      "name": "برغر الدجاج",
+      "items": [
+        {
+          "id": "crispy-chicken-burger",
+          "name": "كريسبي تشيكن برغر",
+          "description": "صدر دجاج مقرمش ذهبي متبّل مع سلطة كول سلو طازجة، مخلل خيار، ومايونيز حار داخل خبز البريوش.",
+          "basePrice": 34000,
+          "price": 34000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-sides",
+      "name": "المقبلات",
+      "items": [
+        {
+          "id": "cheesy-fries",
+          "name": "بطاطا مقلية بالجبن",
+          "description": "بطاطا ذهبية مقرمشة مغطاة بصلصة الشيدر الساخنة وشرائح الهالبينو.",
+          "basePrice": 28000,
+          "price": 28000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "crispy-onion-rings",
+          "name": "حلقات بصل مقرمشة",
+          "description": "حلقات بصل ذهبية مقرمشة تُقدّم ساخنة مع صوص التغميس الخاص.",
+          "basePrice": 22000,
+          "price": 22000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-drinks",
+      "name": "المشروبات",
+      "items": [
+        {
+          "id": "iced-cola-lemon",
+          "name": "كولا مثلجة بالليمون",
+          "description": "مشروب غازي بارد يُقدّم مع مكعبات الثلج وشريحة ليمون طازجة.",
+          "basePrice": 12000,
+          "price": 12000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        }
+      ]
+    }
+  ]
+}
