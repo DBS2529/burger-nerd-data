@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T22:52:00.028Z",
+  "updatedAt": "2026-12-13T22:54:15.456Z",
   "categories": [
     {
       "id": "cat-beef-burgers",
@@ -384,6 +384,17 @@
           "discountPercent": 28,
           "image": "",
           "available": true
+        },
+        {
+          "id": "item-1797202451004-d5r",
+          "name": "ميرندا",
+          "description": "",
+          "basePrice": 50,
+          "price": 50,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": false
         }
       ]
     }
