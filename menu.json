@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T12:00:00Z",
+  "updatedAt": "2026-12-13T16:09:25.833Z",
   "categories": [
     {
       "id": "cat-beef",
@@ -61,7 +61,7 @@
           "basePrice": 28000,
           "price": 28000,
           "offerActive": false,
-          "discountPercent": 0,
+          "discountPercent": 20,
           "image": "",
           "available": true
         },
@@ -91,7 +91,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "",
-          "available": true
+          "available": false
         }
       ]
     }
