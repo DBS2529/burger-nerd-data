@@ -592,5 +592,10 @@
         }
       ]
     }
-  ]
+  ],
+  "restaurantName": "برغر نيرد",
+  "currency": "ل.س",
+  "whatsappNumber": "963984533759",
+  "deliveryFee": 0,
+  "updatedAt": "2026-12-13T17:26:17.968Z"
 }
