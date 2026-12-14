@@ -3,7 +3,7 @@
   "currency": "ل.س",
   "whatsappNumber": "963984533759",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-13T22:57:33.039Z",
+  "updatedAt": "2026-12-14T06:27:35.776Z",
   "categories": [
     {
       "id": "cat-beef-burgers",
@@ -362,41 +362,7 @@
     {
       "id": "cat-1797201051915",
       "name": "المشروبات",
-      "items": [
-        {
-          "id": "item-1797201081679-s67",
-          "name": "ببسي",
-          "description": "",
-          "basePrice": 50,
-          "price": 50,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
-          "available": true
-        },
-        {
-          "id": "item-1797201370933-xe8",
-          "name": "سفن اب",
-          "description": "",
-          "basePrice": 70,
-          "price": 70,
-          "offerActive": false,
-          "discountPercent": 28,
-          "image": "",
-          "available": true
-        },
-        {
-          "id": "item-1797202451004-d5r",
-          "name": "ميرندا",
-          "description": "",
-          "basePrice": 50,
-          "price": 50,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/qvD54Cqg/classic-beef-burger-meal.webp",
-          "available": true
-        }
-      ]
+      "items": []
     }
   ]
 }
